@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @frontdevhappiness
-- 👀 I’m interested in ...
+- 👀 I’m interested in ...web development, mobile applications, ui/ux product designs
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ..happinessgodfrey8@gmail.com
 
